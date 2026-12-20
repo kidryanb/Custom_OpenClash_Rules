@@ -1,0 +1,3 @@
+# 仅作目标名单，须在家庭侧与 NS2 来源条件同时匹配。
+payload:
+  - DOMAIN,p01.lp1.savanna.srv.nintendo.net
