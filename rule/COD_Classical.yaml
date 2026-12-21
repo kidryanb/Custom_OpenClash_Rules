@@ -1,3 +1,10 @@
-# 仅 COD 品牌域名（含网页和静态资源），不匹配共享平台、通用 UDP 或纯 IP 对局。
+# COD 品牌及已知服务端点，不兜底共享平台、通用 UDP 或纯 IP 对局。
 payload:
   - DOMAIN-SUFFIX,callofduty.com
+  # Steam IW/MWR 和 COD 对象存储
+  - DOMAIN,iw-pc-steam-auth3.prod.demonware.net
+  - DOMAIN,iw-pc-steam-lobby.prod.demonware.net
+  - DOMAIN,iw-pc-steam-qbl.prod.demonware.net
+  - DOMAIN,mwr-pc-steam-auth3.prod.demonware.net
+  - DOMAIN,mwr-pc-steam-lobby.prod.demonware.net
+  - DOMAIN,objectstore-publishers-cod.prod.demonware.net
