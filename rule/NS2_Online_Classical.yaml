@@ -1,3 +1,9 @@
 # 仅作目标名单，须在家庭侧与 NS2 来源条件同时匹配。
 payload:
   - DOMAIN-SUFFIX,npln.srv.nintendo.net
+  # NEX 游戏服务及 NAT 检测（含兼容端点）
+  - DOMAIN-SUFFIX,s.n.srv.nintendo.net
+  - DOMAIN,nncs1.p01.lp1.n.n.srv.nintendo.net
+  - DOMAIN,nncs2.p01.lp1.n.n.srv.nintendo.net
+  - DOMAIN,nncs1-lp1.n.n.srv.nintendo.net
+  - DOMAIN,nncs2-lp1.n.n.srv.nintendo.net
